@@ -19,6 +19,7 @@ A consolidated list of non-claims, distilled from each paper's
 12. **The framework is unfalsifiable.** Every claim has a falsifier; see [`../01-falsifiers-and-roadmap.md`](../01-falsifiers-and-roadmap.md).
 13. **The biological substrate is settled.** Hypotheses H-RP-1/2/3 (rung–cortical, predictive-coding, bio-substrate) name the open questions about substrate mapping. They are conjectural.
 14. **Cosmic recurrence is established.** Even within the withheld Extension IV, the non-periodic recurrence claim is a Conditional Proposition under H-aperiodic, not a theorem.
+15. **Microtubules are a uniquely necessary substrate (Note G addendum).** Note G probes tubulin dipoles as one candidate substrate realisation of the σ-paired dipole class. The Orchestrated Objective Reduction (Orch OR) hypothesis is not endorsed; for IV anaesthetics the GABA-A / NMDA primary sites remain the canonical mechanism. Volatile-vs-IV R\_phase differential is pre-registered under H-MT-Bridge, not validated.
 
 ## Reviewer escape hatch
 

@@ -134,6 +134,8 @@ def main() -> int:
          "Note A synthetic regeneration"),
         ("notes/Note-C-closure-as-distance/repro/strict_vs_passleaning_audit.py",
          "Note C strict-vs-PASS-leaning audit"),
+        ("notes/Note-G-tubulin-dipole-closure/repro/tubulin_dipole_demo.py",
+         "Note G T1-T7 anaesthetic-detuning probes"),
     ]
     for rel, label in sl_demos:
         script = REPO_ROOT / rel

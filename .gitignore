@@ -44,6 +44,11 @@ ENV/
 # External data (large; download via repro/shared/data_access.md)
 external/
 
+# Note G fetched structural data (~21 MB; regenerable via fetch_external_data.py)
+**/external_data/pdb/
+**/external_data/emdb/
+**/external_data/fetch_manifest.json
+
 # OS / editor cruft
 .DS_Store
 Thumbs.db

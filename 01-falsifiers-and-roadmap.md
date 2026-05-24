@@ -41,6 +41,14 @@ The dyad-level and flow proxies would be weakened or falsified by any of:
 - **Expert music or expert flow substrate satisfies CAD-PASS but FlowIndex fails.** An expert-music-performance or expert-gameplay EEG cohort, passing the applicability diagnostic, that fails to discriminate flow from non-flow at $d_z > 0.5$ would falsify the FlowIndex-as-flow-proxy claim.
 - **Single-term ablations match or outperform FlowIndex on real PASS substrates.** If any one of FlowIndex's four constituent terms alone discriminates flow vs non-flow at the same effect size as the multiplicative composite, the four-condition structural-simultaneity claim of Paper II §13.3 is weakened to a single-term proxy.
 
+## Molecular-substrate falsifiers (Note G, exploratory addendum)
+
+The σ-paired dipole / tubulin probe would be weakened or falsified by any of:
+
+- **H-MT-Bridge fails on equipotent-dose differential.** A sevoflurane-vs-propofol equipotent-dose EEG cohort ($n \geq 10$ subjects, $\geq 60$-channel, processed via SL-002 pipeline) producing $R_{\mathrm{phase}}$ displacement ratio $R_{\mathrm{sevo}} / R_{\mathrm{propofol}} \leq 1.0$ falsifies H-MT-Bridge as stated. This does **not** falsify Paper I's substrate result, the closure framework's substrate-agnostic stance, or any other paper in the programme.
+- **Substrate-mapping no-go.** A constructed no-go theorem showing the $V_{600}$ σ-paired class and the MT protofilament Fourier modes cannot align under any group-equivariant identification would falsify the substrate-mapping route specifically (not the σ-paired class itself).
+- **Tubulin dipole magnitude outside consensus.** A new DFT/MD study returning a per-dimer dipole magnitude outside the $500$–$3000$ D literature range would force the T2 input to be revisited; the volatile-subset Spearman ordering is robust within that range but not necessarily outside it.
+
 ## Roadmap priority (post-release)
 
 In decreasing order of importance:

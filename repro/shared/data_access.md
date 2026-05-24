@@ -160,11 +160,31 @@ Each script writes its results to `notes/<Note>/repro/output/` as JSON +
 PNG. Expected hashes for committed results are in
 `repro/shared/expected_hashes.json` where applicable.
 
+## Structural-biology data (Note G addendum)
+
+### Tubulin / microtubule PDB structures (Note G)
+
+| Field | Value |
+|---|---|
+| Source | https://www.rcsb.org/ (PDB REST file download) |
+| Licence | RCSB public domain |
+| Expected path | `notes/Note-G-tubulin-dipole-closure/external_data/pdb/` |
+| Download | `python notes/Note-G-tubulin-dipole-closure/repro/fetch_external_data.py --pdb` |
+| Entries | 1JFF, 4O4H, 5SYC, 5SYE, 6E7B, 3J6F, 6DPV (~17 MB total) |
+| Script | `notes/Note-G-tubulin-dipole-closure/repro/tubulin_dipole_demo.py` |
+| Expected result | T1: σ-paired dipole class dim 4 at λ = 6φ; T6: volatile-subset Spearman ρ = +0.94 (n=11) |
+
+### Literature data tables (committed; no download needed)
+
+- `notes/Note-G-tubulin-dipole-closure/external_data/D4_tubulin_dipole_literature.csv` — 10 DFT/MD tubulin dipole values from Mershin 2004, Tuszynski 1998–2022, Craddock 2009, Kalra 2020, Sahu 2013.
+- `notes/Note-G-tubulin-dipole-closure/external_data/D5_anaesthetic_potency.csv` — 14 anaesthetics with MAC / EC₅₀, oil:gas partition, and tubulin K_d where measured. Sources: Eger 2001, Franks & Lieb 1994, Hemmings 2005, Eckenhoff lab series.
+
 ## Data licence summary
 
 - OpenNeuro datasets: most under CC0 1.0. Check each dataset's `dataset_description.json` for the actual licence.
 - BETSE: BSD 3-Clause (upstream).
 - ARIA-chess: see upstream repository.
 - HCP: HCP data use agreement; not redistributed.
+- RCSB PDB: public domain.
 
 No external dataset is committed to this repository.

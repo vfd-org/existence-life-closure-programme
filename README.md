@@ -61,6 +61,32 @@ conditional consciousness application.
 | **E** | FlowIndex | 9 | [`notes/Note-E-flow-cortical-closure/`](notes/Note-E-flow-cortical-closure/) |
 | **F** | Dyadic Joint Meaning | 8 | [`notes/Note-F-hyperscanning-joint-meaning/`](notes/Note-F-hyperscanning-joint-meaning/) |
 
+### Exploratory addendum (added post v1.0.0-rc1; expanded in v1.2.0-rc1)
+
+| # | Title | Pages | Folder |
+|--:|---|--:|---|
+| **G** | Anaesthetic Detuning of the σ-Paired Closure Dipole Mode | 30 | [`notes/Note-G-tubulin-dipole-closure/`](notes/Note-G-tubulin-dipole-closure/) |
+
+Note G is a focused exploratory probe of tubulin electric dipoles, β-tubulin
+aromatic-network structure, and the σ-paired closure dipole class. It identifies
+**five candidate β-tubulin closure-control nodes** — βY210, βY202, βY185,
+βF214, βY53 — and proposes a single in-vitro mutagenesis falsifier (H-CCN, F4)
+measuring anaesthetic-induced collective-mode disruption on the Craddock 2017
+THz / dielectric / Trp-fluorescence assay at ≥ 1.5× matched controls. A
+secondary pre-registered prediction (H-MT-Bridge) predicts the sevoflurane /
+propofol cortical R\_phase ratio at equipotent doses should exceed 1.5.
+
+The note is built on top of the Hameroff / Tuszyński / Craddock prior work
+(βY210 is partially literature-validated by Craddock 2012 docking; the
+Craddock 2017 THz assay is the primary H-CCN endpoint) and is **compatible
+with, but not dependent on, Orchestrated Objective Reduction (Orch OR)**.
+It does NOT claim consciousness is measured or explained, NOT claim
+microtubules are uniquely necessary as a substrate, and is NOT a re-statement
+of Orch OR. Twenty-six deterministic in-silico probes (T1–T11, T14–T28,
+seed 42) plus a literature mutagenesis search (T24) build the ranking.
+
+For a non-specialist summary see [`notes/Note-G-tubulin-dipole-closure/docs/public_release_summary.md`](notes/Note-G-tubulin-dipole-closure/docs/public_release_summary.md).
+
 ---
 
 ## Key claim boundaries
