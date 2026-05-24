@@ -85,8 +85,6 @@ microtubules are uniquely necessary as a substrate, and is NOT a re-statement
 of Orch OR. Twenty-six deterministic in-silico probes (T1–T11, T14–T28,
 seed 42) plus a literature mutagenesis search (T24) build the ranking.
 
-For a non-specialist summary see [`notes/Note-G-tubulin-dipole-closure/docs/public_release_summary.md`](notes/Note-G-tubulin-dipole-closure/docs/public_release_summary.md).
-
 ---
 
 ## Key claim boundaries

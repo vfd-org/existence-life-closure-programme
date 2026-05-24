@@ -1119,8 +1119,7 @@ can only include $4$ of the $5$ predicted residues.
 \subsection{\textsf{T24} --- Literature mutagenesis context}\label{ssec:t24}
 
 Targeted search of published $\beta$-tubulin mutagenesis literature for
-the H-CCN top-$5$ residues (full details in
-\texttt{docs/literature\_mutation\_search.md}). Findings:
+the H-CCN top-$5$ residues. Findings:
 
 \textbf{Partial published validation:}
 
@@ -1148,8 +1147,7 @@ the H-CCN top-$5$ residues (full details in
     region produce measurable MT-polymerisation phenotypes -- consistent
     with H-CCN's prediction that $\beta$Y$185$ is a functionally critical
     aromatic-network residue. (Specific Y$222$F primary citations are
-    omitted here pending direct verification; the relevant literature is
-    summarised in \texttt{docs/literature\_mutation\_search.md}.)
+    omitted here pending direct verification.)
 \end{itemize}
 
 \textbf{Novel predictions (no published mutagenesis located):}
@@ -1446,21 +1444,18 @@ candidate. The closest extant comparison studies (notably a 2024
 medRxiv preprint on EEG signatures at different propofol vs sevoflurane
 concentrations) do not deposit raw data publicly. Consequently the
 H-MT-Bridge ratio test cannot be executed today from existing public
-EEG data. Author-contact letters drafted for likely
-data-holding groups are reproduced in
-\texttt{docs/author\_contact\_request.md}.
+EEG data; it requires either author-shared cohort-level summary
+statistics or a new equipotent-dose cohort.
 
-To preserve the falsifier discipline, Note G ships three companion
-documents (all under \texttt{docs/}):
-
-\begin{itemize}\itemsep0pt
-  \item \textbf{\texttt{literature\_meta\_extraction.md}}: audit of what is and is not known from published literature about the four SL-002 R\textsubscript{phase} components under each agent. \emph{Finding:} four of four components are not directly measured for sevoflurane in any locatable public study; magnitude inference from literature is not possible. The data table is committed at \texttt{external\_data/D6\_literature\_meta\_effects.csv}.
-  \item \textbf{\texttt{author\_contact\_request.md}}: data-share request letter template addressed to seven candidate groups (Sun \& Brown MGH, Akeju MGH, Sleigh Auckland, Purdon MGH, Mashour Michigan, Sleboda Cambridge, Cornelissen Boston Children's). Asks only for cohort-level summary statistics on the four composite features; no raw data required.
-  \item \textbf{\texttt{preregistration\_H\_MT\_Bridge.md}}: complete pre-registered protocol package. Specifies cohort acceptance criteria ($n \geq 10$ within-subject, equipotent doses, $\geq 60$-ch EEG), the frozen SL-002 processing pipeline, the bootstrap-based statistical test, sample-size calculation, decision rules (ratio $< 0.8$ falsifies; ratio $\geq 1.5$ supports; intermediate ratios inconclusive), and an adversarial-review checklist.
-\end{itemize}
-
-The three documents together make the falsifier test \emph{turn-key} for
-any future lab or data-holding researcher.
+The pre-registered H-MT-Bridge protocol -- cohort acceptance criteria
+($n \geq 10$ within-subject, equipotent doses, $\geq 60$-ch EEG), the
+frozen SL-002 processing pipeline, the bootstrap-based statistical
+test, sample-size calculation, decision rules (ratio $< 0.8$
+falsifies; ratio $\geq 1.5$ supports; intermediate ratios
+inconclusive), and an adversarial-review checklist -- is fully
+specified within this paper (see \S\ref{ssec:t7} and the H-MT-Bridge
+Conditional Proposition statement; falsifier F$1$ in
+\S\ref{sec:falsifier_path}).
 
 \section{Limitations and falsifiers}
 
@@ -1534,8 +1529,8 @@ assumption, and the decision rule.
     bootstrap $95\%$ CI excluding $1.5$, falsifies H-MT-Bridge.
     Power: at the SL-002 effect size $d_z = 1.90$, $n=10$ within-subject
     yields $> 0.8$ power for detecting a true ratio of $1.5$ vs $1.0$.
-    Full pre-registered protocol in
-    \texttt{docs/preregistration\_H\_MT\_Bridge.md}.
+    The frozen SL-002 processing pipeline is documented in the
+    Note B / SL-002 release packet.
   \item \textbf{Falsifier-F2 (substrate-mapping no-go).} A re-derivation of the per-protofilament
     Fourier basis with a worked-out non-trivial structural correspondence
     to the $V_{600}$ $\sigma$-paired class would \emph{strengthen} the
